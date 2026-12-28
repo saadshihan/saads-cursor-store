@@ -1,6 +1,8 @@
 # Saads Cursor Store for Windows
 
-**[Saad Shihan](https://www.linkedin.com/in/saad-shihan-193768393/)**, co-founder of **Granetra**, developed Saads Cursor Store, a free desktop customization app for Windows 10 and 11. Choose an animated mouse pointer, try its matching link hand and pair it with a live wallpaper.
+**[Saad Shihan](https://saadshihan.github.io/saads-cursor-store/saad-shihan.html)**, co-founder of **Granetra**, developed Saads Cursor Store, a free desktop customization app for Windows 10 and 11. Choose an animated mouse pointer, try its matching link hand and pair it with a live wallpaper.
+
+[Preview three cursor trails in your browser](https://saadshihan.github.io/saads-cursor-store/#preview) · [Windows cursor and wallpaper setup guide](https://saadshihan.github.io/saads-cursor-store/windows-cursor-guide.html)
 
 **[Download Saads Cursor Store 5.1 for Windows (ZIP)](https://github.com/saadshihan/saads-cursor-store/releases/download/v5.1.0/Saads-Cursor-Store-5.1-Windows.zip)** · [Release notes and checksum](https://github.com/saadshihan/saads-cursor-store/releases/tag/v5.1.0) · [itch.io](https://saad-shihan.itch.io/saads-cursor-store)
 
